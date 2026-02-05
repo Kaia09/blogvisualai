@@ -1,0 +1,7 @@
+{
+  "name": "V1 of BlogVisualAI - Intelligent Content Enhancer",
+  "description": "Analyze blog articles to intelligently suggest and generate optimized visual content using Gemini AI. Features include automatic placement detection, AI image generation, and batch ZIP export.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
